@@ -33,7 +33,7 @@ metadata가 로드 된 시점에 발생.<br>
 - [timeupdate](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/timeupdate_event)<br>
 currentTime 속성이 변경되는 시점에 발생
 <br><br>
-# 같이 살펴보면 좋은 문서
+# 같이 살펴보면 좋은 내용
 ## `<input type="range">`
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range)<br>
 ![image](https://github.com/user-attachments/assets/e0aac92d-b14f-4bce-ac42-6c77adfd4b74)
@@ -45,3 +45,13 @@ currentTime 속성이 변경되는 시점에 발생
 드래그를 마쳤을 때 변경
 * `input`<br>
 실시간으로 변경
+<br><br>
+## 시간 formatting 트릭
+```javascript
+const formatTime = (seconds) =>
+  new Date(seconds * 1000).toISOString().substring(11, 19);
+```
+![image](https://github.com/user-attachments/assets/0e3f1c49-3388-446f-bd3b-eb8c917788aa)
+
+밀리초만큼을 인자로 받고,<br>
+포매팅된 시간을 문자열로 잘라옴
