@@ -10,7 +10,10 @@
 - [HTMLMediaElement.muted](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/muted)<br>
 오디오 음소거 여부를 `Boolean` 값으로 반환합니다. 음소거라면 `true` 반대는 `false` 를 반환
 - [HTMLMediaElement.paused](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/paused) `읽기전용`<br>
-미디어 일시 정지 여부를 `Boolean` 값으로 반환<br><br>
+미디어 일시 정지 여부를 `Boolean` 값으로 반환<br>
+- [HTMLMediaElement.defaultMuted](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/defaultMuted)<br>
+`Boolean` 기본적으로 음소거 상태인지 표시하는 [muted](https://developer.mozilla.org/ko/docs/Web/HTML/Element/video#muted) HTML 속성 값을 `Boolean`으로 반환
+<br><br>
 # 유용한 메소드들
 - [HTMLMediaElement.play()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play)<br>
 미디어 재생
