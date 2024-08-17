@@ -79,4 +79,5 @@ window.addEventListener("keydown", (event) => {
 
 ### 유용한 Instance properties
 - `Document.fullscreenElement`<br>
-현재 풀스크린 모드로 보여지고 있는 element를 알려줌
+현재 풀스크린 모드로 보여지고 있는 element를 알려줌<br>
+null을 반환하는 경우 documnet는 풀스크린 모드가 아니다.
