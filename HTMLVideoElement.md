@@ -21,3 +21,5 @@
 미디어 일시 정지를 요청하고 paused 상태로 진입하는 시점에 발생.<br>
 일반적으로 [HTMLMediaElement.pause()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/pause) 메소드가 호출되는 시점.<br>
 `video.addEventListener("pause", handlePause);`
+- [play](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play_event)<br>
+[HTMLMediaElement.play()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play) 메소드 호출이나 `autoplay` 속성에 의해<br>`paused` 프로퍼티가 `true` 에서 `false`로 전환되는 시점에 발생.
