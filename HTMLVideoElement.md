@@ -60,7 +60,7 @@ const formatTime = (seconds) =>
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code)<br>
 엔터 눌렀을 때 일시정지/재생과 같은 키보드를 통한 영상 컨트롤
 ```javascript
-window.addEventListener("keydown", function (event) {
+window.addEventListener("keydown", (event) => {
   if (event.code == "Enter") {
     handlePlayClick();
   }
