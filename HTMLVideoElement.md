@@ -30,6 +30,8 @@
 metadata가 로드 된 시점에 발생.<br>
   * metadata란? 비디오를 제외한 모든 것.<br>
 비디오의 시간, 가로/세로 크기 등 
+- [timeupdate](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/timeupdate_event)<br>
+currentTime 속성이 변경되는 시점에 발생
 <br><br>
 # 같이 살펴보면 좋은 문서
 ## `<input type="range">`
