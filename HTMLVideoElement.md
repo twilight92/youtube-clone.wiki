@@ -29,7 +29,7 @@
 - [loadedmetadata](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/loadedmetadata_event)<br>
 metadata가 로드 된 시점에 발생.<br>
   * metadata란? 비디오를 제외한 모든 것.<br>
-비디오의 시간, 가로/세로 크기 
+비디오의 시간, 가로/세로 크기 등 
 <br><br>
 # 같이 살펴보면 좋은 문서
 ## `<input type="range">`
