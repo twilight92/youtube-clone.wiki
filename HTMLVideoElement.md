@@ -72,14 +72,11 @@ window.addEventListener("keydown", (event) => {
 비디오 풀스크린
 
 ### 유용한 Instance methods
-```javascript
-// 풀스크린
-Element.requestFullscreen();
-
-// 풀스크린 해제
-Document.exitFullscreen();
-```
+- `Element.requestFullscreen();`<br>
+풀스크린
+- `Document.exitFullscreen();`<br>
+풀스크린 해제
 
 ### 유용한 Instance properties
-`Document.fullscreenElement`<br>
+- `Document.fullscreenElement`<br>
 현재 풀스크린 모드로 보여지고 있는 element를 알려줌
