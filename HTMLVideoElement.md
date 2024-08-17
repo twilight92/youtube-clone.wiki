@@ -70,6 +70,8 @@ window.addEventListener("keydown", (event) => {
 ## Fullscreen API
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API)<br>
 비디오 풀스크린
+
+### 유용한 Instance methods
 ```javascript
 // 풀스크린
 Element.requestFullscreen();
@@ -77,3 +79,6 @@ Element.requestFullscreen();
 // 풀스크린 해제
 Document.exitFullscreen();
 ```
+
+### 유용한 Instance properties
+`Document.fullscreenElement`
