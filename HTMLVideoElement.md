@@ -27,7 +27,9 @@
 - [play](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play_event)<br>
 [HTMLMediaElement.play()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play) 메소드 호출이나 `autoplay` 속성에 의해<br>`paused` 프로퍼티가 `true` 에서 `false`로 전환되는 시점에 발생.
 - [loadedmetadata](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/loadedmetadata_event)<br>
-메타데이터가 로드 된 시점에 발생.
+metadata가 로드 된 시점에 발생.<br>
+  * metadata란? 비디오를 제외한 모든 것.<br>
+비디오의 시간, 가로/세로 크기 
 <br><br>
 # 같이 살펴보면 좋은 문서
 ## `<input type="range">`
