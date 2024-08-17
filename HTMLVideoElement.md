@@ -30,3 +30,9 @@
 # 같이 살펴보면 좋은 문서
 ## `<input type="range">`
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range)
+<br><br>
+### 사용 가능한 이벤트
+* `change`<br>
+드래그를 마쳤을 때 변경
+* `input`<br>
+실시간으로 변경
