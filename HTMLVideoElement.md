@@ -55,3 +55,14 @@ const formatTime = (seconds) =>
 
 밀리초만큼을 인자로 받고,<br>
 포매팅된 시간을 문자열로 잘라옴
+<br><br>
+## KeyboardEvent: code property
+[공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/code)<br>
+엔터 눌렀을 때 일시정지/재생과 같은 키보드를 통한 영상 컨트롤
+```javascript
+window.addEventListener("keydown", function (event) {
+  if (event.code == "Enter") {
+    handlePlayClick();
+  }
+});
+```
