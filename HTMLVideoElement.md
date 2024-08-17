@@ -26,6 +26,8 @@
 `video.addEventListener("pause", handlePause);`
 - [play](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play_event)<br>
 [HTMLMediaElement.play()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play) 메소드 호출이나 `autoplay` 속성에 의해<br>`paused` 프로퍼티가 `true` 에서 `false`로 전환되는 시점에 발생.
+- [loadedmetadata](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/loadedmetadata_event)<br>
+메타데이터가 로드 된 시점에 발생.
 <br><br>
 # 같이 살펴보면 좋은 문서
 ## `<input type="range">`
