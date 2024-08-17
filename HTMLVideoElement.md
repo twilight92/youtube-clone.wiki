@@ -2,7 +2,7 @@
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement)<br>
 오디오와 비디오에 통용되는 미디어 관련 확장성을 제공하기 위해<br>[HTMLElement](https://developer.mozilla.org/ko/docs/Web/API/HTMLElement)에 메소드와 프로퍼티를 추가한 인터페이스<br><br>
 [HTMLVideoElement](https://developer.mozilla.org/ko/docs/Web/API/HTMLVideoElement) 와 [HTMLAudioElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement) 는 이 인터페이스를 상속<br><br>
-# 유용한 속성들
+# 유용한 속성
 - [HTMLMediaElement.currentTime](https://developer.mozilla.org/ko/docs/Web/API/HTMLMediaElement/currentTime)<br>
 현재 재생 시점을 초 단위로 표현한 `double`값. 이 값을 세팅하여 재생 시점을 변경할 수 있다.
 - [HTMLMediaElement.duration](https://developer.mozilla.org/ko/docs/Web/API/HTMLMediaElement/duration) `읽기전용`<br>
@@ -10,4 +10,9 @@
 - [HTMLMediaElement.muted](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/muted)<br>
 오디오 음소거 여부를 `Boolean` 값으로 반환합니다. 음소거라면 `true` 반대는 `false` 를 반환
 - [HTMLMediaElement.paused](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/paused) `읽기전용`<br>
-미디어 일시 정지 여부를 `Boolean` 값으로 반환
+미디어 일시 정지 여부를 `Boolean` 값으로 반환<br><br>
+# 유용한 메소드
+- [HTMLMediaElement.play()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play)<br>
+미디어 재생
+- [HTMLMediaElement.pause()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/pause)<br>
+미디어 재생 일시정지
