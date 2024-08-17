@@ -66,3 +66,14 @@ window.addEventListener("keydown", (event) => {
   }
 });
 ```
+<br><br>
+## Fullscreen API
+[공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API)<br>
+비디오 풀스크린
+```javascript
+// 풀스크린
+Element.requestFullscreen();
+
+// 풀스크린 해제
+Document.exitFullscreen();
+```
