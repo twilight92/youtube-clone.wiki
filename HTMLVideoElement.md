@@ -38,7 +38,7 @@ currentTime 속성이 변경되는 시점에 발생
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range)<br>
 ![image](https://github.com/user-attachments/assets/e0aac92d-b14f-4bce-ac42-6c77adfd4b74)
 
-비디오 시간이나 볼륨 설정에 사용
+비디오 시간(timeline)이나 볼륨 설정에 사용
 <br><br>
 ### 사용 가능한 이벤트
 * `change`<br>
