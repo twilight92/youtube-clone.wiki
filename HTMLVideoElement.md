@@ -29,7 +29,8 @@
 <br><br>
 # 같이 살펴보면 좋은 문서
 ## `<input type="range">`
-[공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range)
+[공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/range)<br>
+![image](https://github.com/user-attachments/assets/e0aac92d-b14f-4bce-ac42-6c77adfd4b74)
 <br><br>
 ### 사용 가능한 이벤트
 * `change`<br>
