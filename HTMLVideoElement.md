@@ -28,6 +28,7 @@
 [HTMLMediaElement.play()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/play) 메소드 호출이나 `autoplay` 속성에 의해<br>`paused` 프로퍼티가 `true` 에서 `false`로 전환되는 시점에 발생.
 - [loadedmetadata](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/loadedmetadata_event)<br>
 metadata가 로드 된 시점에 발생.<br>
+`video.addEventListener("loadedmetadata", handleLoadedMetadata);`
   * metadata란? 비디오를 제외한 모든 것.<br>
 비디오의 시간, 가로/세로 크기 등 
 - [timeupdate](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/timeupdate_event)<br>
