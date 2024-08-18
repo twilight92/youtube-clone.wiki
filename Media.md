@@ -73,3 +73,4 @@ recorder.ondataavailable = (event) => {
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#download)<br>
 URL을 다운로드 해준다.<br>
 값은 `filename`값과 함께 또는 값 없이 사용할 수 있다.
+`a.download = "MyRecoding.webm";`
