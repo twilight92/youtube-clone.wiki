@@ -57,8 +57,8 @@ ondataavailable = (event) => {};
 브라우저 메모리에서만 가능한 URL을 만들어준다.
 ```javascript
 recorder.ondataavailable = (event) => {
-  const video = URL.createObjectURL(event.data);
-  console.log(video);
+  const videoFile = URL.createObjectURL(event.data);
+  video.src = videoFile;
 };
 ```
 
@@ -66,3 +66,6 @@ recorder.ondataavailable = (event) => {
 이 URL은 웹사이트 상에 존재하는 URL처럼 보이지만 실제로는 없다.<br>
 단지 브라우저의 메모리를 가리키기만 하는 URL일 뿐이다.<br>
 ![image](https://github.com/user-attachments/assets/6fdb5cd7-a26e-446f-895f-a9dcc5dedea8)<br>
+<br>
+이 URL은 브라우저에 의해 만들어졌고 브라우저에서만 존재한다.<br>
+
