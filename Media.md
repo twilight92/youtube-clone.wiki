@@ -31,7 +31,14 @@ MediaRecorder()
 <br>
 
 ## 유용한 이벤트
-- `dataavailable` `MediaRecorder.stop()`시 발생되는 이벤트
+- `dataavailable` `MediaRecorder.stop()`시 발생되는 이벤트<br>
+```javascript
+// addEventListener() 하거나
+addEventListener("dataavailable", (event) => {});
+
+// 이벤트 핸들러 속성을 설정
+ondataavailable = (event) => {};
+```
 <br>
 
 ## 유용한 메서드
