@@ -49,6 +49,20 @@ ondataavailable = (event) => {};
 <br>
 
 ## 참고
-![image](https://github.com/user-attachments/assets/adf25f20-6724-40a8-9dbf-a0928e35782c)
+![image](https://github.com/user-attachments/assets/adf25f20-6724-40a8-9dbf-a0928e35782c)<br>
+<br>
 
 ## 같이 살펴보면 좋은 내용
+### createObjectURL
+브라우저 메모리에서만 가능한 URL을 만들어준다.
+```javascript
+recorder.ondataavailable = (event) => {
+  const video = URL.createObjectURL(event.data);
+  console.log(video);
+};
+```
+
+이 URL은 파일을 가리킨다.<br>
+이 URL은 웹사이트 상에 존재하는 URL처럼 보이지만 실제로는 없다.<br>
+단지 브라우저의 메모리를 가리키기만 하는 URL일 뿐이다.<br>
+![image](https://github.com/user-attachments/assets/6fdb5cd7-a26e-446f-895f-a9dcc5dedea8)<br>
