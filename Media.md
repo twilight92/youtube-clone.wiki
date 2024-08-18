@@ -21,3 +21,8 @@ const stream = await navigator.mediaDevices.getUserMedia({
 # MediaRecorder
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder)<br>
 비디오/오디오의 녹화 기능 제공
+<br>
+## Constructor
+```javascript
+MediaRecorder()
+```
