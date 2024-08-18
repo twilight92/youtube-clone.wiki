@@ -14,5 +14,6 @@ getUserMedia(constraints)
 const stream = await navigator.mediaDevices.getUserMedia({
   audio: true,
   video: true,
+  // video: { width: 300, height: 100},
 });
 ```
