@@ -45,7 +45,7 @@ ondataavailable = (event) => {};
 
 ## 유용한 메서드
 - `MediaRecorder.start()` 녹화 시작
-- `MediaRecorder.stop()` 녹화 중단/중단시 최종 video를 담은 dataavailable event가 발생된다.
+- `MediaRecorder.stop()` 녹화 종료/종료시 최종 video를 담은 dataavailable event가 발생된다.
 <br>
 
 ## 참고
