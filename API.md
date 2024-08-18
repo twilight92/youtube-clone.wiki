@@ -9,6 +9,8 @@ interactivity라 함은 URL이 바뀌지 않아도 페이지에서 변화가 생
 ```javascript
 return res.sendStatus(200);
 ```
+![image](https://github.com/user-attachments/assets/4e73249d-2eac-4f26-b988-def8a9e4959d)
+
 <br>
 
 ## `sendStatus()`와 `status().render()`의 차이점
