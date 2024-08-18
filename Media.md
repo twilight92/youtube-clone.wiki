@@ -32,7 +32,8 @@ MediaRecorder()
 
 ## 유용한 이벤트
 - `dataavailable` `MediaRecorder.stop()`시 발생되는 이벤트<br>
-event로 data property를 가진 BlobEvent를 받게 된다.
+event로 data property를 가진 BlobEvent를 받게 된다.<br>
+(data를 받으면 사용자가 다운로드 받게 만들 수 있다.)
 ```javascript
 // addEventListener() 하거나
 addEventListener("dataavailable", (event) => {});
