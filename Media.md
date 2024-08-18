@@ -73,4 +73,12 @@ recorder.ondataavailable = (event) => {
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#download)<br>
 URL을 다운로드 해준다.<br>
 값은 `filename`값과 함께 또는 값 없이 사용할 수 있다.<br>
-`a.download = "MyRecoding.webm";`
+`a.download = "MyRecoding.webm";` (.webm은 모든 컴퓨터에서 동작함)<br><br>
+몇몇 컴퓨터에서는 mp4를 사용할 수 있는데 이 경우
+```javascript
+// webm
+recorder = new MediaRecorder(stream);
+
+// mp4도 지원하려면(지정하더라도 지원하지 않는 컴퓨터에서는 콘솔에서 mp4 비디오는 지원하지 않는다는 에러가 뜰 것)
+recorder = new MediaRecorder(stream, { mimeType: "video/webm" });
+```
