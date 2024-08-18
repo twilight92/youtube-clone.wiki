@@ -67,5 +67,8 @@ recorder.ondataavailable = (event) => {
 단지 브라우저의 메모리를 가리키기만 하는 URL일 뿐이다.<br>
 ![image](https://github.com/user-attachments/assets/6fdb5cd7-a26e-446f-895f-a9dcc5dedea8)<br>
 <br>
-이 URL은 브라우저에 의해 만들어졌고 브라우저에서만 존재한다.<br>
+이 URL은 브라우저에 의해 만들어졌고 브라우저에서만 존재한다.<br><br>
 
+### a 태그의 download 속성
+[공식 문서](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#download)<br>
+URL을 다운로드 해준다.
