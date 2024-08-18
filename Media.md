@@ -1,6 +1,7 @@
-# 미디어 장치: getUserMedia() 메서드
+# mediaDevices: getUserMedia() 메서드
 [공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)<br>
-미디어 입력을 사용할 수 있는 권한을 요청하며,<br>
+mediaDevices는 카메라, 마이크와 같은 미디어 장치에 접근하게 한다.<br>
+getUserMedia() 메서드는 미디어 입력을 사용할 수 있는 권한을 요청하며,<br>
 이를 통해 [MediaStream](https://developer.mozilla.org/en-US/docs/Web/API/MediaStream)요청된 유형의 미디어가 포함된 트랙이 생성
 
 ## Syntax
