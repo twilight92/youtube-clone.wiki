@@ -7,6 +7,13 @@ interactive(상호작용)하게 만들 수 있는 가장 기본적인 방법.<br
 interactivity라 함은 URL이 바뀌지 않아도 페이지에서 변화가 생기는 것.<br>
 예를들면 댓글을 달면 URL이 바뀌지 않는 것.
 ```javascript
+// 요청
+fetch(`/api/videos/${id}/view`, {
+  method: "POST",
+});
+```
+```javascript
+// 응답
 return res.sendStatus(200);
 ```
 ![image](https://github.com/user-attachments/assets/4e73249d-2eac-4f26-b988-def8a9e4959d)
