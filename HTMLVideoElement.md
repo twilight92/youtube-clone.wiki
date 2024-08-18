@@ -34,6 +34,8 @@ metadata가 로드 된 시점에 발생.<br>
 - [timeupdate](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/timeupdate_event)<br>
 currentTime 속성이 변경되는 시점에 발생<br>
 `video.addEventListener("timeupdate", handleTimeUpdate);`
+- [ended](https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/ended)<br>
+미디어 재생 완료 여부를 `Boolean` 값으로 반환.
 <br><br>
 # 같이 살펴보면 좋은 내용
 ## `<input type="range">`
