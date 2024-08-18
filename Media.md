@@ -26,3 +26,6 @@ const stream = await navigator.mediaDevices.getUserMedia({
 ```javascript
 MediaRecorder()
 ```
+
+## 유용한 메서드
+- `MediaRecorder.start()` 녹화 시작
