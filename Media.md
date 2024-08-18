@@ -7,6 +7,8 @@
 ```javascript
 getUserMedia(constraints)
 ```
+<br>
+
 ## Parameters
 매개변수 [constraints](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia#constraints)는 `video`및 `audio`로 이루어진 객체<br>
 `video`및 `audio`의 값은 `boolean` 또는 `object`
@@ -26,6 +28,12 @@ const stream = await navigator.mediaDevices.getUserMedia({
 ```javascript
 MediaRecorder()
 ```
+<br>
+
+## 유용한 이벤트
+- `dataavailable` `MediaRecorder.stop()`시 발생되는 이벤트
+<br>
 
 ## 유용한 메서드
 - `MediaRecorder.start()` 녹화 시작
+- `MediaRecorder.stop()` 녹화 중단/중단시 최종 video를 담은 dataavailable event가 발생된다.
