@@ -1,0 +1,18 @@
+# 미디어 장치: getUserMedia() 메서드
+[공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)<br>
+미디어 입력을 사용할 수 있는 권한을 요청하며,<br>
+이를 통해 [MediaStream](https://developer.mozilla.org/en-US/docs/Web/API/MediaStream)요청된 유형의 미디어가 포함된 트랙이 생성
+
+## Syntax
+```javascript
+getUserMedia(constraints)
+```
+## Parameters
+매개변수 [constraints](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia#constraints)는 `video`및 `audio`로 이루어진 객체<br>
+`video`및 `audio`의 값은 `boolean` 또는 `object`
+```javascript
+const stream = await navigator.mediaDevices.getUserMedia({
+  audio: true,
+  video: true,
+});
+```
