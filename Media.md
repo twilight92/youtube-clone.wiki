@@ -83,3 +83,5 @@ recorder = new MediaRecorder(stream);
 // mp4도 지원하려면(지정하더라도 지원하지 않는 컴퓨터에서는 콘솔에서 mp4 비디오는 지원하지 않는다는 에러가 뜰 것)
 recorder = new MediaRecorder(stream, { mimeType: "video/webm" });
 ```
+
+그러나 .webm은 재생시간이 지나지 않는 등의 문제가 있어 mp4로 변환이 필요
