@@ -87,5 +87,24 @@ recorder = new MediaRecorder(stream, { mimeType: "video/webm" });
 
 ### FFmpeg
 [공식 문서](https://www.ffmpeg.org/)<br>
-그러나 .webm은 재생시간이 지나지 않는 등의 문제가 있어 mp4로 변환이 필요함<br>
-비디오와 관련된 모든 것을 할 수 있는 FFmpeg 프레임워크 사
+그러나 .webm은 영상길이가 없고 움직임도 없는 등의 문제가 있어 mp4로 변환이 필요함<br>
+비디오와 관련된 모든 것을 할 수 있는 FFmpeg 프레임워크 사용<br>
+- 비디오의 스크린샷
+- 비디오를 통한 gif 생성
+- 오디오 추출
+- 오디오 형식 변경
+- 오디오 제거
+- 자막 추가 등
+
+문제는 백엔드에서 실행해야 하는데 이것은 서버를 이용한만큼 비용이 든다.(메모리, 그래픽 장치 등)<br>
+<br>
+
+### WebAssembly
+[공식 문서](https://webassembly.org/)<br>
+그래서 필요한 WebAssembly.<br>
+개방형 표준으로 프론트엔드에서 매우 빠른 코드를 실행할 수 있게 해준다.<br>
+실행 비용이 큰 프로그램들을 브라우저에서 실행할 수 있다.<br>
+FFmpeg와 결합하여 사용한다.
+
+
+
