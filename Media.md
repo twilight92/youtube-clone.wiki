@@ -99,6 +99,10 @@ recorder = new MediaRecorder(stream, { mimeType: "video/webm" });
 문제는 백엔드에서 실행해야 하는데 이것은 서버를 이용한만큼 비용이 든다.(메모리, 그래픽 장치 등)<br>
 FFmpeg는 C프로그램이다.<br>
 그러나 웹어셈블리를 이용하면 브라우저에서 FFmpeg를 실행시킬 수 있다.
+```js
+npm install @ffmpeg/ffmpeg @ffmpeg/core
+```
+<br>
 
 [ffmpeg.wasm](https://github.com/ffmpegwasm/ffmpeg.wasm)는 비디오를 변환하기 위해 사용자의 컴퓨터를 사용한다.<br>
 ※ 유튜브의 경우 업로드 된 비디오를 그들의 비싼 서버에서 변환<br>
