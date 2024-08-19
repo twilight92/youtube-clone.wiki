@@ -84,4 +84,7 @@ recorder = new MediaRecorder(stream);
 recorder = new MediaRecorder(stream, { mimeType: "video/webm" });
 ```
 
-그러나 .webm은 재생시간이 지나지 않는 등의 문제가 있어 mp4로 변환이 필요
+### FFmpeg
+[공식 문서](https://www.ffmpeg.org/)<br>
+그러나 .webm은 재생시간이 지나지 않는 등의 문제가 있어 mp4로 변환이 필요함<br>
+비디오와 관련된 모든 것을 할 수 있는 FFmpeg 프레임워크 사
