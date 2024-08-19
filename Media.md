@@ -88,6 +88,7 @@ recorder = new MediaRecorder(stream, { mimeType: "video/webm" });
 ### FFmpeg
 [공식 문서](https://www.ffmpeg.org/)<br>
 그러나 .webm은 영상길이가 없고 움직임도 없는 등의 문제가 있어 mp4로 변환이 필요함<br>
+(iOS에서는 webm 비디오를 볼 수 없을 수도 있다.)<br>
 비디오와 관련된 모든 것을 할 수 있는 FFmpeg 프레임워크 사용<br>
 - 비디오의 스크린샷
 - 비디오를 통한 gif 생성
