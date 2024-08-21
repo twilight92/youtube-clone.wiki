@@ -26,7 +26,7 @@ npm install @ffmpeg/ffmpeg @ffmpeg/core
 6. 위에서 만든 파일을 읽어들인다(uint8Arry).<br>`const testFile = ffmpeg.FS("readFile", "파일명.확장자")`
 7. 진짜 필요한 것은 0과 1로 이루어진 binary 파일이다. 이는 uint8Arry.buffer를 통해서 얻을 수 있다.<br>new Blob은 자바스크립트의 파일과 같은(file-like) 객체를 만들어 준다.<br>이를 위해서 blob에 binary data를 줘야한다.<br>`const testBlob = newBlob(testFile.buffer, {type: "video/mp4"})`
 8. blob 파일을 가지고 objectURL(링크)을 만든다.<br>`const testUrl = URL.createObjectURL(testBlob)`
-9. a 태그 href 속성에 위 URL을 넣어준다.<br>`a.href = mp4Url`
+9. a 태그 href 속성에 위 URL을 넣어준다.<br>`a.href = testUrl`
 <br>
 
 # 발생했던 오류와 해결
