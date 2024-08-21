@@ -29,6 +29,17 @@ npm install @ffmpeg/ffmpeg @ffmpeg/core
 9. a 태그 href 속성에 위 URL을 넣어준다.<br>`a.href = testUrl;`
 <br>
 
+## 속도 개선을 위한 추가 작업
+- 파일 링크 해제(파일을 계속 들고 있으면 브라우저가 느려짐)<br>`ffmpeg.FS("unlink", "파일명.확장자");`
+- URL 객체에서 제거<br>`ffmpeg.FS("unlink", "URL.revokeObjectURL(testFile);");`
+<br>
+콘솔로 unlink 확인<br>
+
+![image](https://github.com/user-attachments/assets/15666c7e-fe5f-4393-b8de-69254415a939)
+
+
+<br>
+
 # 발생했던 오류와 해결
 ```js
 Uncaught (in promise) TypeError: (0 , _ffmpeg_ffmpeg__WEBPACK_IMPORTED_MODULE_0__.createFFmpeg) is not a function 
