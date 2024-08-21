@@ -6,7 +6,7 @@
 <br><br>
 
 # why?
-Transcode Video(webm → mp4)<br>
+Transcode Video(webm → mp4)<br><br>
 webm은 대부분의 최신 웹 브라우저에서 네이티브로 지원하며, HTML5와의 호환성이 뛰어나지만<br>
 재생 시간을 조절할 수 없는 등의 문제가 있어 mp4로의 변환이 필요함
 <br><br>
