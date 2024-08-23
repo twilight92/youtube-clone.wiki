@@ -12,7 +12,8 @@
 
 # API
 ## `.single(fieldname)`
-단일 파일을 수락
+단일 파일을 수락<br>
+단일 파일은 `req.file`에 저장된다.
 
 ## `.array(fieldname[, maxCount])`
 파일 배열을 수락(다수의 영상이나 사)<br>
