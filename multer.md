@@ -32,3 +32,7 @@
   { name: 'gallery', maxCount: 8 }
 ]
 ```
+
+`req.files`를 콘솔로 찍었을 때 예시<br>
+![image](https://github.com/user-attachments/assets/9be2a96c-436a-49e5-bf4d-6765d613163f)
+
