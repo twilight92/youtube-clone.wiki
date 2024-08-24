@@ -20,6 +20,7 @@ import flash from "express-flash";
 const app = express();
 app.use(flash());
 ```
+<br>
 
 ## use in middleware or controller
 req.flash() 함수를 호출한 매세지 생성<br>
