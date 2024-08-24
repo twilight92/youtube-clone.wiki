@@ -23,7 +23,7 @@ app.use(flash());
 <br>
 
 ## use in middleware or controller
-req.flash() 함수를 호출한 메세지 생성<br>
+`req.flash()` 함수를 호출한 메세지 생성<br>
 메세지 타입과 내용을 인자로 받는다.
 
 ```js
