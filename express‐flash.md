@@ -13,7 +13,10 @@ const app = express();
 app.use(flash());
 ```
 
-## use in middleware or controller(메세지 생성)
+## use in middleware or controller
+req.flash() 함수를 호출한 매세지 생성<br>
+메세지 타입과 내용을 인자로 받는다.
+
 ```js
 // middlewares.js
 export const protectorMiddleware = (req, res, next) => {
