@@ -13,7 +13,17 @@ const app = express();
 app.use(flash());
 ```
 
-## use in middleware
+## use in middleware or controller(메세지 생성)
 ```js
 // middlewares.js
+export const protectorMiddleware = (req, res, next) => {
+  if (req.session.loggedIn) {
+    next();
+  } else {
+    // flash message 생성(메세지 타입, 내용)
+    req.flash("error", "Not authorized");
+
+    return res.redirect("/login");
+  }
+};
 ```
