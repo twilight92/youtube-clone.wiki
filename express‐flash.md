@@ -5,6 +5,7 @@
 # 사용법
 ## set up
 ```js
+// server.js
 import express from "express";
 import flash from "express-flash";
 
@@ -13,3 +14,6 @@ app.use(flash());
 ```
 
 ## use in middleware
+```js
+// middlewares.js
+```
