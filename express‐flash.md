@@ -1,6 +1,8 @@
 # express-flash란?
 [공식 문서](https://www.npmjs.com/package/express-flash)<br>
-사용자에게 flash 메세지를 남길 수 있게 해주는 미들웨어
+사용자에게 flash 메세지를 남길 수 있게 해주는 미들웨어<br><br>
+flash 메세지의 마법같은 점은 한 번만 보여진다는 것<br>
+메세지가 한 번 보여지고 나면 express가 메세지를 cache에서 지워버림
 <br><br>
 
 # install
@@ -38,4 +40,18 @@ export const protectorMiddleware = (req, res, next) => {
     return res.redirect("/login");
   }
 };
+```
+
+## use in views
+```js
+// base.pug
+body
+    if messages.error
+        span=messages.error
+    if messages.info
+        span=messages.info
+    include partials/header
+    main
+        block content
+    include partials/footer
 ```
