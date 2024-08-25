@@ -43,7 +43,7 @@ export const protectorMiddleware = (req, res, next) => {
 ```
 
 ## use in views
-※ flash 미들웨러는 messages라고 하는 locals를 사용할 수 있게 해준다.
+※ flash 미들웨어는 messages라고 하는 locals를 사용할 수 있게 해준다.
 ```js
 // base.pug
 body
