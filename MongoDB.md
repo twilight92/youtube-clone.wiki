@@ -12,4 +12,4 @@ MongoDB는 오픈 소스 NoSQL 데이터베이스 시스템으로, 전통적인 
 - `db` - 현재 사용 중인 db
 - `show collections` - 현재 선택된 데이터베이스 내에 있는 모든 컬렉션의 목록을 표시
 - `db.<collections>.find()` - 특정 컬렉션에 저장된 문서들을 조회
-- `db.<collections>.deleteMany({})` - 특정 조건을 만족하는 모든 문서를 삭제합니다.
+- `db.<collections>.deleteMany({})` - 특정 조건을 만족하는 모든 문서를 삭제
