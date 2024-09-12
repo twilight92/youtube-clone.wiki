@@ -1,6 +1,7 @@
+# Express
 [공식 문서](https://expressjs.com/ko/4x/api.html)
 
-# Request
+## Request
 request를 받으면 응답해야한다.<br>
 html 또는 텍스트 또는 종료 또는 status code
 ```js
@@ -9,5 +10,10 @@ const handleHome = (req, res) = > res.end();
 
 app.get("/", handleHome);
 ```
+<br>
 
-# Response
+## Response
+<br><br>
+
+
+# Middlewares
