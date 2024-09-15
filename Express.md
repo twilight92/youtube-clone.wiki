@@ -63,7 +63,6 @@ app.use(privateMiddleware);
 app.get("/", testMiddleware, handleHome);
 app.get("/protected", handleProtected);
 ```
-<br>
 
 ### app.use
 - 목적<br>미들웨어 함수나 경로와 상관없이 실행되는 로직을 처리할 때 사용합니다.
