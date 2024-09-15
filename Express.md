@@ -63,6 +63,7 @@ app.use(privateMiddleware);
 app.get("/", testMiddleware, handleHome);
 app.get("/protected", handleProtected);
 ```
+미들웨어는 애플리케이션 내에서 순차적으로 실행된다.<br>만약 요청을 가로채 처리하고 싶다면 `app.use`를 사용,<br>특정 경로에서 GET 요청에 응답을 주고 싶다면 `app.get`을 사용
 
 ### app.use
 - 목적<br>미들웨어 함수나 경로와 상관없이 실행되는 로직을 처리할 때 사용한다.
