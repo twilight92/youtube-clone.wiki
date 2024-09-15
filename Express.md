@@ -55,11 +55,11 @@ const handleProtected = (req, res) => {
   return res.send("welcome to the private lounge");
 };
 
-// use(): middleware를 global 하게 쓰려면 맨 위에 있어야한다.
+// use(): middleware를 global 하게 쓰려면 맨 위에 위치
 app.use(logger);
 app.use(privateMiddleware);
 
-// get(): 특정 경로에 대한 요
+// get(): 특정 경로에 대한 요청
 app.get("/", testMiddleware, handleHome);
 app.get("/protected", handleProtected);
 ```
