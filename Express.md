@@ -27,7 +27,7 @@ HTTP request 는 어떤 route(url) 에 대한 HTTP Method 요청이고 서버는
 Middle software<br>
 middleware는 request와 response 사이에 있다.<br><br>
 미들웨어는 컨트롤러가 request 처리 작업을 완료하고 response를 전달하기 전에 request 처리를 도와주는 콜백함수이다.<br>
-(실질적으로 컨트롤러가 미들웨어 그 자체이다./모든 것이 미들웨어)<br>
+(실질적으로 컨트롤러가 미들웨어 그 자체이다./모든 것이 미들웨어)<br><br>
 미들웨어는 request 오브젝트와, response 오브젝트 말고도 next 파라미터를 갖는다.<br>
 next 파라미터는 다음으로 request 를 처리할 콜백함수를 담고있다.
 ```js
