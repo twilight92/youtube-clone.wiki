@@ -59,7 +59,7 @@ const handleProtected = (req, res) => {
 app.use(logger);
 app.use(privateMiddleware);
 
-// get(): 특정 경로에 대한 요청
+// get(): 특정 경로에 대한 get 요청
 app.get("/", testMiddleware, handleHome);
 app.get("/protected", handleProtected);
 ```
