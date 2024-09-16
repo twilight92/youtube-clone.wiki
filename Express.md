@@ -72,3 +72,8 @@ app.get("/protected", handleProtected);
 ### app.get
 - 목적<br>특정 경로에 대한 GET 요청을 처리한다.
 - 동작 방식<br>app.get은 오직 GET 메서드로 들어온 요청만 처리합니다.<br>주로 특정 경로에서 데이터를 반환하거나, 페이지를 렌더링하는 용도로 사용된다.
+<br><br>
+
+## morgan
+[공식 문서](https://www.npmjs.com/package/morgan)<br>
+node.js용 request logger middleware
